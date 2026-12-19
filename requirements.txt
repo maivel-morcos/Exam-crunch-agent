@@ -1,0 +1,15 @@
+google-genai>=2.0         # free Gemini API (default)
+anthropic>=1.9            # optional paid alternative
+langgraph>=1.2
+pymupdf>=1.26
+pydantic>=2.10
+python-dotenv>=1.0
+scikit-learn>=1.6
+pandas>=2.2
+streamlit>=1.50
+# optional integrations (Google Sheets / Calendar)
+gspread>=6.1
+google-auth>=2.35
+google-api-python-client>=2.150
+# tests
+pytest>=8
