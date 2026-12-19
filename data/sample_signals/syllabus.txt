@@ -1,0 +1,7 @@
+Signals and Systems - syllabus
+- LTI systems and convolution: linearity, time invariance, impulse response, convolution
+- Fourier series: periodic, harmonics, fourier coefficients, fourier series
+- Fourier transform: fourier transform, spectrum, frequency response, modulation
+- Laplace transform: laplace, poles, zeros, region of convergence
+- Sampling: sampling, nyquist, aliasing, reconstruction
+- Z-transform: z-transform, discrete-time, unit circle, difference equation

@@ -1,0 +1,120 @@
+{
+  "priority": {
+    "folds": [
+      {
+        "held_out_exam": "final_2021_spring.pdf",
+        "train_exams": 2,
+        "held_out_marks": 100.0,
+        "topics_on_paper": 4,
+        "top3": {
+          "agent": 0.3,
+          "slides_baseline": 0.6,
+          "random": 0.194,
+          "oracle": 0.85
+        },
+        "top5": {
+          "agent": 0.6,
+          "slides_baseline": 0.85,
+          "random": 0.328,
+          "oracle": 1.0
+        },
+        "top8": {
+          "agent": 0.6,
+          "slides_baseline": 1.0,
+          "random": 0.543,
+          "oracle": 1.0
+        }
+      },
+      {
+        "held_out_exam": "final_2022_spring.pdf",
+        "train_exams": 3,
+        "held_out_marks": 100.0,
+        "topics_on_paper": 4,
+        "top3": {
+          "agent": 0.8,
+          "slides_baseline": 0.6,
+          "random": 0.207,
+          "oracle": 0.8
+        },
+        "top5": {
+          "agent": 0.8,
+          "slides_baseline": 0.8,
+          "random": 0.338,
+          "oracle": 1.0
+        },
+        "top8": {
+          "agent": 0.8,
+          "slides_baseline": 0.8,
+          "random": 0.527,
+          "oracle": 1.0
+        }
+      }
+    ],
+    "mean": {
+      "top3": {
+        "agent": 0.55,
+        "slides_baseline": 0.6,
+        "random": 0.201,
+        "oracle": 0.825
+      },
+      "top5": {
+        "agent": 0.7,
+        "slides_baseline": 0.825,
+        "random": 0.333,
+        "oracle": 1.0
+      },
+      "top8": {
+        "agent": 0.7,
+        "slides_baseline": 0.9,
+        "random": 0.535,
+        "oracle": 1.0
+      }
+    },
+    "n_topics": 15,
+    "ks": [
+      3,
+      5,
+      8
+    ]
+  },
+  "tagging": {
+    "skipped": "no labels - run eval/make_label_sheet.py and fill eval/labels/<course>.csv"
+  },
+  "quiz": {
+    "generated": 6,
+    "checker_rejected_rate": 0.0,
+    "has_valid_citation_rate": 1.0,
+    "grounded_rate(sim>=0.10)": 1.0,
+    "mean_grounding_similarity": 0.832,
+    "rating_sheet": "E:\\Orange training (AI agent)\\finalProject\\eval\\results\\sample_signals_quiz_sample.csv"
+  },
+  "e2e": {
+    "runs": 1,
+    "success_rate": 1.0,
+    "mean_seconds": 16.86,
+    "failures": []
+  },
+  "usage": {
+    "quiz": {
+      "calls": 3,
+      "input_tokens": 1828,
+      "output_tokens": 1829,
+      "seconds": 7.861692500009667,
+      "cost_usd": 0.0
+    },
+    "grader-verify": {
+      "calls": 3,
+      "input_tokens": 2253,
+      "output_tokens": 841,
+      "seconds": 22.324377999990247,
+      "cost_usd": 0.0
+    },
+    "TOTAL": {
+      "calls": 6,
+      "input_tokens": 4081,
+      "output_tokens": 2670,
+      "seconds": 30.186070499999914,
+      "cost_usd": 0.0
+    }
+  }
+}
