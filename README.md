@@ -103,12 +103,10 @@ weights can be changed in `.env`. The full details are in [docs/ARCHITECTURE.md]
 * "Three days left" triage mode that keeps only the topics covering most of the marks.
 * Google Sheets dashboard, Google Calendar events and a daily e-mail. Without credentials, these are
   written to local CSV, `.ics` and HTML files instead, so everything still works.
-* Runs at **no cost** on Gemini's free tier. Paid Claude is an optional alternative, and an offline mode
-  needs no API key at all.
 
 ## Quick start
 
-**1. Install** (tested with Python 3.14):
+**1. Install**:
 
 ```powershell
 py -m venv .venv
@@ -118,7 +116,7 @@ copy .env.example .env
 
 Open `.env` and paste a free Gemini API key from <https://aistudio.google.com/apikey>.
 
-**2. Get some course material.** Either download a real public course (MIT OCW 6.003 Signals and Systems):
+**2. Get some course material.** Either download a real public course ( Signals and Systems):
 
 ```powershell
 .venv\Scripts\python scripts\download_ocw.py --quizzes
